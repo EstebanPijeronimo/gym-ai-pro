@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gym AI Pro</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#22c55e">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script defer src="app.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>🏋️ Gym AI Pro</h1>
+
+  <!-- LOGIN -->
+  <div id="login" class="card">
+    <h2>Tu entrenador personal</h2>
+    <input id="name" placeholder="Escribe tu nombre">
+    <button id="enter">Entrar</button>
+  </div>
+
+  <!-- APP -->
+  <div id="app" class="hidden">
+
+    <div class="card">
+      <h2 id="welcome"></h2>
+
+      <input type="number" id="weight" placeholder="Peso actual (kg)">
+
+      <select id="level">
+        <option value="principiante">Principiante</option>
+        <option value="intermedio">Intermedio</option>
+        <option value="avanzado">Avanzado</option>
+      </select>
+
+      <div class="days">
+        <button class="day">L</button>
+        <button class="day">M</button>
+        <button class="day">X</button>
+        <button class="day">J</button>
+        <button class="day">V</button>
+        <button class="day">S</button>
+        <button class="day">D</button>
+      </div>
+
+      <button id="generate">Generar rutina</button>
+      <button id="saveWeight">Guardar peso</button>
+
+    </div>
+
+    <div class="card" id="routine"></div>
+
+    <div class="card" id="coach"></div>
+
+    <div class="card">
+      <canvas id="chart"></canvas>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
